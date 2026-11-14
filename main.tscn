@@ -1,11 +1,60 @@
 [gd_scene format=3 uid="uid://3d8yht2uy5ga"]
 
 [ext_resource type="Script" uid="uid://drx0eg60njvns" path="res://player.gd" id="1_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://bea3r3iojgsco" path="res://images/landing.jpg" id="1_lquwl"]
 [ext_resource type="Texture2D" uid="uid://b7ytvixpg1g5q" path="res://images/jared.png" id="2_h2yge"]
+[ext_resource type="Texture2D" uid="uid://ddpdtrd0tbnna" path="res://images/hls.png" id="3_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://b3lkvhijek7yh" path="res://hls.tscn" id="3_h2yge"]
 
 [node name="Node2D" type="Node2D" unique_id=2120563590]
 position = Vector2(206, 426)
+
+[node name="Landing" type="Sprite2D" parent="." unique_id=60734998]
+position = Vector2(781, -205.99998)
+scale = Vector2(0.9840047, 0.9840047)
+texture = ExtResource("1_lquwl")
+
+[node name="LandingSite" type="Area2D" parent="." unique_id=1555449493 groups=["landingSite"]]
+
+[node name="Sprite2D" type="Sprite2D" parent="LandingSite" unique_id=610094049]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="LandingSite" unique_id=1468016388]
+polygon = PackedVector2Array(948, 224, 949, 85, 742, 79, 502, 126, 350, 180, 322, 229, 776, 232)
+
+[node name="LandedHLS1" type="Sprite2D" parent="." unique_id=2023690810]
+visible = false
+position = Vector2(750, 101)
+rotation = 0.0051155216
+scale = Vector2(0.25208327, 0.25208327)
+texture = ExtResource("3_1bvp3")
+
+[node name="LandedHLS2" type="Sprite2D" parent="." unique_id=1657994279]
+visible = false
+position = Vector2(670, 114)
+rotation = 0.0051155216
+scale = Vector2(0.25208327, 0.25208327)
+texture = ExtResource("3_1bvp3")
+
+[node name="LandedHLS3" type="Sprite2D" parent="." unique_id=1649312651]
+visible = false
+position = Vector2(588, 112)
+rotation = 0.0051155216
+scale = Vector2(0.25208327, 0.25208327)
+texture = ExtResource("3_1bvp3")
+
+[node name="LandedHLS4" type="Sprite2D" parent="." unique_id=2013088146]
+visible = false
+position = Vector2(491, 119)
+rotation = 0.0051155216
+scale = Vector2(0.25208327, 0.25208327)
+texture = ExtResource("3_1bvp3")
+
+[node name="LandedHLS5" type="Sprite2D" parent="." unique_id=374531124]
+visible = false
+position = Vector2(865, 91)
+rotation = 0.0051155216
+scale = Vector2(0.25208327, 0.25208327)
+texture = ExtResource("3_1bvp3")
 
 [node name="Player" type="CharacterBody2D" parent="." unique_id=156875117]
 position = Vector2(318, -58)
@@ -16,27 +65,62 @@ position = Vector2(-39.416664, 20.300003)
 scale = Vector2(0.30194446, 0.30194446)
 texture = ExtResource("2_h2yge")
 
-[node name="Area2D" type="Area2D" parent="Player" unique_id=980354350]
+[node name="CapturedArea" type="Area2D" parent="Player" unique_id=980354350]
 position = Vector2(1, 2)
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Player/Area2D" unique_id=444298384]
-position = Vector2(-52.999985, 47)
-scale = Vector2(0.6140202, 0.6140202)
-polygon = PackedVector2Array(14, -216, 58, -187, 56, -125, 44, -57, 50, -23, 121, 30, 155, 59, 167, 76, 167, 130, -129, 132, -113, 64, -85, 37, -43, 15, -39, -4, -43, -15, -52, -19, -68, -44, -81, -84, -76, -131, -73, -190, -55, -210, -25, -219)
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Player/CapturedArea" unique_id=1082241305]
+polygon = PackedVector2Array(-76, -63, -34, -64, -19, -57, -21, -15, -27, 16, -25, 34, 12, 64, 23, 77, 19, 108, -119, 107, -115, 83, -81, 61, -72, 48, -80, 33, -92, 18, -99, -4, -99, -33, -96, -56)
+
+[node name="CapturedHLS" type="Sprite2D" parent="Player" unique_id=499678064]
+visible = false
+position = Vector2(-6.999999, 52)
+rotation = 0.44916785
+scale = Vector2(0.25208327, 0.25208327)
+texture = ExtResource("3_1bvp3")
 
 [node name="HLS" parent="." unique_id=203111940 groups=["hls"] instance=ExtResource("3_h2yge")]
-position = Vector2(9, 8)
+position = Vector2(81, -192)
+rotation = -0.5642065
 
 [node name="HLS2" parent="." unique_id=23834923 groups=["hls"] instance=ExtResource("3_h2yge")]
-position = Vector2(119, -258)
+position = Vector2(189, -360)
+rotation = -1.7368529
 
 [node name="HLS3" parent="." unique_id=1350397416 groups=["hls"] instance=ExtResource("3_h2yge")]
 position = Vector2(768, -271)
+rotation = 0.8982103
 
 [node name="HLS4" parent="." unique_id=994587621 groups=["hls"] instance=ExtResource("3_h2yge")]
-position = Vector2(467, -214)
+position = Vector2(540, -225.99997)
+rotation = -0.7126096
 
 [node name="HLS5" parent="." unique_id=353066029 groups=["hls"] instance=ExtResource("3_h2yge")]
-position = Vector2(831, 89)
+position = Vector2(-101, -279)
+rotation = 0.54113835
 
-[connection signal="area_entered" from="Player/Area2D" to="Player" method="_on_area_2d_area_entered"]
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1881552688]
+
+[node name="MissionSuccess" type="Label" parent="CanvasLayer" unique_id=994201050]
+visible = false
+offset_left = 365.99997
+offset_top = 218.0
+offset_right = 489.99997
+offset_bottom = 241.0
+scale = Vector2(4.4123707, 4.4123707)
+text = "Mission Success"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LandingCounter" type="Label" parent="CanvasLayer" unique_id=2143629162]
+offset_left = 10.0
+offset_top = 8.0
+offset_right = 98.0
+offset_bottom = 31.0
+text = "Landings: 0"
+
+[node name="EndTimer" type="Timer" parent="." unique_id=756769559]
+wait_time = 5.0
+
+[connection signal="area_entered" from="LandingSite" to="Player" method="_on_landing_site_area_entered"]
+[connection signal="area_entered" from="Player/CapturedArea" to="Player" method="_on_area_2d_area_entered"]
+[connection signal="timeout" from="EndTimer" to="Player" method="_on_timer_timeout"]

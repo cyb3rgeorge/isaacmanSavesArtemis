@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://clp4o4lhyogei"]
+
+[ext_resource type="Texture2D" uid="uid://bea3r3iojgsco" path="res://images/landing.jpg" id="1_ouk20"]
+[ext_resource type="Texture2D" uid="uid://b7ytvixpg1g5q" path="res://images/jared.png" id="2_mae5d"]
+[ext_resource type="Script" uid="uid://daekrnmjrrm8y" path="res://control.gd" id="3_mae5d"]
+
+[node name="Node2D" type="Node2D" unique_id=1357228171]
+
+[node name="Landing" type="Sprite2D" parent="." unique_id=1663709160]
+position = Vector2(582, 343)
+scale = Vector2(0.5717773, 0.5717773)
+texture = ExtResource("1_ouk20")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1602016168]
+position = Vector2(1027, 402.00003)
+scale = Vector2(0.7893056, 0.7893056)
+texture = ExtResource("2_mae5d")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=539137796]
+
+[node name="Title2" type="Label" parent="CanvasLayer" unique_id=2003894809]
+offset_left = 29.000002
+offset_top = 98.0
+offset_right = 94.0
+offset_bottom = 121.0
+scale = Vector2(7.68, 7.68)
+text = "Artemis"
+
+[node name="Title" type="Label" parent="CanvasLayer" unique_id=1516744656]
+offset_left = 25.0
+offset_top = 33.0
+offset_right = 149.21054
+offset_bottom = 56.0
+scale = Vector2(5.4799986, 5.4799986)
+text = "Isaacman Saves"
+
+[node name="Control" type="Control" parent="." unique_id=327519560]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("3_mae5d")
+
+[node name="Button" type="Button" parent="Control" unique_id=312785559]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.393
+anchor_top = 7.175
+anchor_right = 7.4280005
+anchor_bottom = 9.802
+offset_left = -8.719994
+offset_right = -81.120026
+offset_bottom = -34.080017
+scale = Vector2(1.48, 1.48)
+text = "Initiate Mission"
+
+[connection signal="pressed" from="Control/Button" to="Control" method="_on_button_pressed"]
