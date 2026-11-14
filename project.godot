@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="skibidi67"
+config/name="isaacmanSavesArtemis"
 run/main_scene="uid://clp4o4lhyogei"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
