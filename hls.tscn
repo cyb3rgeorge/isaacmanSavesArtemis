@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://b3lkvhijek7yh"]
+
+[ext_resource type="Texture2D" uid="uid://ddpdtrd0tbnna" path="res://images/hls.png" id="1_56cee"]
+
+[node name="HLS" type="Area2D" unique_id=203111940]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1210838341]
+position = Vector2(-9.999994, -8.000015)
+scale = Vector2(0.25208327, 0.25208327)
+texture = ExtResource("1_56cee")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1716407312]
+polygon = PackedVector2Array(-10, -97, -1, -80, 3, -62, 4, 73, -25, 73, -25, -53, -23, -71, -16, -90, -11, -97, -9, -97)

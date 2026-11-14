@@ -1,3 +1,42 @@
 [gd_scene format=3 uid="uid://3d8yht2uy5ga"]
 
+[ext_resource type="Script" uid="uid://drx0eg60njvns" path="res://player.gd" id="1_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://b7ytvixpg1g5q" path="res://images/jared.png" id="2_h2yge"]
+[ext_resource type="PackedScene" uid="uid://b3lkvhijek7yh" path="res://hls.tscn" id="3_h2yge"]
+
 [node name="Node2D" type="Node2D" unique_id=2120563590]
+position = Vector2(206, 426)
+
+[node name="Player" type="CharacterBody2D" parent="." unique_id=156875117]
+position = Vector2(318, -58)
+script = ExtResource("1_0xm2m")
+
+[node name="Sprite2D" type="Sprite2D" parent="Player" unique_id=919711096]
+position = Vector2(-39.416664, 20.300003)
+scale = Vector2(0.30194446, 0.30194446)
+texture = ExtResource("2_h2yge")
+
+[node name="Area2D" type="Area2D" parent="Player" unique_id=980354350]
+position = Vector2(1, 2)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Player/Area2D" unique_id=444298384]
+position = Vector2(-52.999985, 47)
+scale = Vector2(0.6140202, 0.6140202)
+polygon = PackedVector2Array(14, -216, 58, -187, 56, -125, 44, -57, 50, -23, 121, 30, 155, 59, 167, 76, 167, 130, -129, 132, -113, 64, -85, 37, -43, 15, -39, -4, -43, -15, -52, -19, -68, -44, -81, -84, -76, -131, -73, -190, -55, -210, -25, -219)
+
+[node name="HLS" parent="." unique_id=203111940 groups=["hls"] instance=ExtResource("3_h2yge")]
+position = Vector2(9, 8)
+
+[node name="HLS2" parent="." unique_id=23834923 groups=["hls"] instance=ExtResource("3_h2yge")]
+position = Vector2(119, -258)
+
+[node name="HLS3" parent="." unique_id=1350397416 groups=["hls"] instance=ExtResource("3_h2yge")]
+position = Vector2(768, -271)
+
+[node name="HLS4" parent="." unique_id=994587621 groups=["hls"] instance=ExtResource("3_h2yge")]
+position = Vector2(467, -214)
+
+[node name="HLS5" parent="." unique_id=353066029 groups=["hls"] instance=ExtResource("3_h2yge")]
+position = Vector2(831, 89)
+
+[connection signal="area_entered" from="Player/Area2D" to="Player" method="_on_area_2d_area_entered"]
